@@ -7,7 +7,7 @@ A work-in-progress website project for St Lawrence Senior School, Ssonde Namugon
 - A responsive starter design with school navigation and sections for academics, admissions, student life, news and events, staff, parents and students, and contact information.
 - A school badge in the header, a mobile navigation menu and placeholder spaces for school photos and other content.
 - Separate HTML, CSS and JavaScript files to make the project easier to develop together.
-- A demonstration contact form that displays a thank-you message and clears the fields. It does NOT send messages yet.
+- A demonstration contact form that clearly states that messages are not sent and preserves entered text. It does NOT send messages yet.
 
 This is an early front-end prototype. A working student portal, real application submission, downloadable forms and message delivery have not been implemented.
 
