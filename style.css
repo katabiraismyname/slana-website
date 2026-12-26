@@ -67,7 +67,7 @@ h2::after{content:"";display:block;width:56px;height:4px;background:var(--gold);
 .gal .ph{aspect-ratio:4/3}
 form{display:grid;gap:12px}
 input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font-size:15px}
-#thanks{display:none;color:var(--brand);font:600 15px system-ui}
+#thanks{color:var(--brand);font:600 15px system-ui}
 .steps{counter-reset:s;list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
 .steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 14px 14px 56px;position:relative}
 .steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--brand);color:var(--brand-text);display:grid;place-items:center;font:700 14px system-ui}

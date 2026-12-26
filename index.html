@@ -12,7 +12,7 @@
 
 <header><div class="wrap bar">
 <a class="logo" href="#home"><img class="crest" src="slana-badge.jpg" alt="St Lawrence Senior School badge"><span><b>St Lawrence Senior School</b><small>Ssonde, Namugongo</small></span></a>
-<button id="menu" aria-label="Menu" aria-expanded="false">☰ Menu</button>
+<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰ Menu</button>
 <nav id="nav"><ul>
 <li><a href="#about">About</a></li><li><a href="#academics">Academics</a></li><li><a href="#life">Student Life</a></li><li><a href="#news">News</a></li><li><a href="#staff">Staff</a></li><li><a href="#parents">Parents</a></li><li><a href="#contact">Contact</a></li><li><a class="cta" href="#admissions">Apply Now</a></li>
 </ul></nav></div></header>
@@ -134,12 +134,13 @@
 <div class="ph map-placeholder">🗺️ Paste your Google Map embed here</div>
 </div>
 <form id="f">
+<p>This form is a demonstration and does not send messages yet. Please do not enter sensitive information.</p>
 <input required placeholder="Your name" aria-label="Your name">
 <input required type="email" placeholder="Email address" aria-label="Email">
 <select aria-label="Enquiry type"><option>Admissions</option><option>Fees</option><option>General enquiry</option></select>
 <textarea rows="4" required placeholder="Your message" aria-label="Message"></textarea>
-<button class="btn p" type="submit">Send Message</button>
-<span id="thanks">Thank you! We will get back to you soon.</span>
+<button class="btn p" type="submit" disabled>Check Message</button>
+<span id="thanks" role="status" hidden>Demo only: your message has not been sent. Your text remains in the form.</span>
 </form></div></section>
 </main>
 
